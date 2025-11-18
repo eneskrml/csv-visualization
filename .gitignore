@@ -1,0 +1,14 @@
+# Sanal Ortam (Virtual Environment)
+venv/
+env/
+.env
+
+# Python Önbellek Dosyaları (Gereksizdir)
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE Ayarları (VS Code, PyCharm vb. ayarları gitmesin)
+.vscode/
+.idea/
+
